@@ -1,0 +1,5 @@
+CP1 Norris cond-mat/0603820; Nature 32842. D=sum p_i², p_i=n_i m_i. At 24 signed intersections D=2u²+1.5x²y². Predicted Haar mass sqrt(3)/pi t log(1/t). Test conditional azimuth and rational rotations.
+CP2 Rational frames miss irrational face diagonals. Separate exact control. Disk quadrature saved.
+CP3 Uniform x nodes under-resolve pole and gave slope 0.184. Switched to dyadic latitude panels.
+CP4 Both proofs in cubic.md
+CP5 Both proofs audited; source, data and figure complete. Rebuild using bash build.sh.
